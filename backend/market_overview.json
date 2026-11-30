@@ -1,0 +1,77 @@
+{
+    "fetched_at_utc": "2026-08-06T16:30:58.591194+00:00",
+    "sentimentScore": 58,
+    "vix_value": 12.16,
+    "indices": [
+        {
+            "name": "NIFTY 50",
+            "price": "\u20b924,636.00",
+            "change": "+0.05%",
+            "isPositive": true,
+            "tracked_as": "NIFTY 50"
+        },
+        {
+            "name": "SENSEX",
+            "price": "\u20b978,954.76",
+            "change": "+0.48%",
+            "isPositive": true,
+            "tracked_as": "S&P BSE SENSEX"
+        }
+    ],
+    "sectors": [
+        {
+            "name": "Technology",
+            "change": "-0.95%",
+            "isPositive": false,
+            "tracked_as": "NIFTY IT"
+        },
+        {
+            "name": "Finance",
+            "change": "+0.56%",
+            "isPositive": true,
+            "tracked_as": "NIFTY BANK"
+        },
+        {
+            "name": "FMCG",
+            "change": "-0.03%",
+            "isPositive": false,
+            "tracked_as": "NIFTY FMCG"
+        },
+        {
+            "name": "Energy",
+            "change": "-0.38%",
+            "isPositive": false,
+            "tracked_as": "NIFTY ENERGY (stale)"
+        },
+        {
+            "name": "Auto",
+            "change": "-1.01%",
+            "isPositive": false,
+            "tracked_as": "NIFTY AUTO"
+        },
+        {
+            "name": "Pharma",
+            "change": "+0.00%",
+            "isPositive": true,
+            "tracked_as": "NIFTY PHARMA"
+        },
+        {
+            "name": "Metals",
+            "change": "-0.99%",
+            "isPositive": false,
+            "tracked_as": "NIFTY METAL"
+        },
+        {
+            "name": "Realty",
+            "change": "-1.32%",
+            "isPositive": false,
+            "tracked_as": "NIFTY REALTY"
+        },
+        {
+            "name": "Media",
+            "change": "-1.28%",
+            "isPositive": false,
+            "tracked_as": "NIFTY MEDIA"
+        }
+    ]
+}

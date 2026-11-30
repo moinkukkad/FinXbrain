@@ -1,0 +1,65 @@
+{
+    "fetched_at_utc": "2026-08-06T15:38:40.929571Z",
+    "funds": [
+        {
+            "short_name": "Mirae Asset Large Cap",
+            "matched_scheme_name": "Mirae Asset Large Cap Fund - Direct Plan - Growth",
+            "scheme_code": "118825",
+            "nav": 130.503,
+            "category": "Equity",
+            "stars": 4,
+            "aum": "\u20b938,120Cr",
+            "r1y": 3.78,
+            "r3y": 10.8,
+            "r5y": 10.26
+        },
+        {
+            "short_name": "SBI Small Cap Fund",
+            "matched_scheme_name": "SBI Small Cap Fund - Direct Plan - Growth",
+            "scheme_code": "125497",
+            "nav": 210.1839,
+            "category": "Equity",
+            "stars": 5,
+            "aum": "\u20b922,450Cr",
+            "r1y": 7.8,
+            "r3y": 12.99,
+            "r5y": 14.93
+        },
+        {
+            "short_name": "HDFC Mid-Cap Opp",
+            "matched_scheme_name": "HDFC Mid Cap Fund - Growth Option - Direct Plan",
+            "scheme_code": "118989",
+            "nav": 235.979,
+            "category": "Equity",
+            "stars": 4,
+            "aum": "\u20b956,780Cr",
+            "r1y": 11.68,
+            "r3y": 20.62,
+            "r5y": 20.63
+        },
+        {
+            "short_name": "ICICI Pru Corporate Bond",
+            "matched_scheme_name": "ICICI Prudential Corporate Bond Fund - Direct Plan - Growth",
+            "scheme_code": "120692",
+            "nav": 33.528,
+            "category": "Debt",
+            "stars": 5,
+            "aum": "\u20b918,200Cr",
+            "r1y": 6.12,
+            "r3y": 7.74,
+            "r5y": 6.98
+        },
+        {
+            "short_name": "SBI Equity Hybrid Fund",
+            "matched_scheme_name": "SBI EQUITY HYBRID FUND - DIRECT PLAN - Growth",
+            "scheme_code": "119609",
+            "nav": 356.7737,
+            "category": "Hybrid",
+            "stars": 4,
+            "aum": "\u20b945,000Cr",
+            "r1y": 7.79,
+            "r3y": 13.85,
+            "r5y": 11.62
+        }
+    ]
+}
